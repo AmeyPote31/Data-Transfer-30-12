@@ -1,0 +1,902 @@
+[
+  {
+    "id": "qb_create_0",
+    "text": "Question Bank → Create/View Question → Fill all mandatory fields → Add Question → Fill question details → Submit.",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_view_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 0,
+      "aliases": ["qb create", "view question", "question management", "create question", "generate question", "add question", "new question", "create question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_create_1",
+    "text": "1. First go to Question Bank. 2. After that click on Create/View Question. 3. After that you will see various options to Fill like: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID. 4. Then click on Add Question → Fill details: Option, Sub Option, Category, Sub Category, DV, ID, Question, Answer. 5. Then Submit",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_view_question",
+      "action": "In_detail_navigation_Steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 1,
+      "aliases": ["qb create in detail", "view question in detail", "question management in detail", "create question in detail", "generate question in detail", "add question in detail", "new question in detail", "create question in detail"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_view_0",
+    "text": "Question Bank → Create/View Question → Fill all mandatory fields → View Question(🔍)",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_view_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 2,
+      "aliases": ["qb view", "view question", "question management", "view question in detail","question Lists", "view questions"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_view_1",
+    "text": "1. First go to Question Bank. 2. After that click on Create/View Question. 3. After that you will see various options to Fill like: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID. 4. Then click on View Question → 5. List of Questions for selected options will be shown on screen. ",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_view_question",
+      "action": "In_detail_navigation_Steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 3,
+      "aliases": ["qb view", "view question", "question management", "view question in detail","question Lists", "view questions"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_deactivate_0",
+    "text": "Question Bank → Create/View Question → Fill all mandatory fields → View Question → Click Cross ❌",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "deactivate_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 4,
+      "aliases": ["disable a question", "deactivate a question", "delete a question", "remove a question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_deactivate_1",
+    "text": "Question Bank → Create/View Question → Fill all mandatory fields → View Question → Select all questions at once through checkbox → Deactivate",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "deactivate_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 5,
+      "aliases": ["disable multiple question", "deactivate multiple question", "delete multiple question", "remove multiple question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_deactivate_2",
+    "text": "1. First go to Question Bank. 2. After that click on Create/View Question. 3. After that you will see various options to Fill like: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID. 4. Then click on View Question. 5. List of Questions for selected options will be shown on screen. 6. For each question You can see the cross ❌ on last column. Click the cross to deactivate the question. 7. To delete multiple questions select all the questions and click deactivate.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "deactivate_question",
+      "action": "In_detail_navigation_Steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 6,
+      "aliases": ["disable multiple question", "deactivate multiple question", "delete multiple question", "remove multiple question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_copy_0",
+    "text": "Question Bank → Create/View Question → Fill all mandatory fields → View Question → Click copy 📖",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "copy_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 7,
+      "aliases": ["copy question", "copy a question", "create question with same information", "make duplicate question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_copy_1",
+    "text": "1. First go to Question Bank. 2. After that click on Create/View Question. 3. After that you will see various options to Fill like: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID. 4. Then click on View Question. 5. List of Questions for selected options will be shown on screen. 6. For each question You can see the copy 📖 on last column. Click the copy to copy that question's information. 7. Now the different question_id with same information will be generated, you can edit or save the informarion.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "copy_question",
+      "action": "In_detail_navigation_Steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 8,
+      "aliases": ["copy question", "copy a question", "create question with same information", "make duplicate question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_edit_0",
+    "text": "Question Bank → Create/View Question → Fill all mandatory fields → View Question → Click Edit (✎)",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "edit_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 9,
+      "aliases": ["edit a question","modify a question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_edit_1",
+    "text": "1. First go to Question Bank. 2. After that click on Create/View Question. 3. After that you will see various options to Fill like: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID. 4. Then click on View Question. 5. List of Questions for selected options will be shown on screen. 6. For each question You can see the edit ✎ on last column. Click that pencil icon ✎ to edit that question's information. 7. Click save. ",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "edit_a_question",
+      "action": "In_detail_navigation_Steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 10,
+      "aliases": ["edit a question","modify a question"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_bulk_0",
+    "text": "Question Bank → Bulk Upload → Fill Course Type and Master Course Name (Course Code auto-fills).",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "bulk_upload",
+      "action": "Upload_multiple_questions",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 11,
+      "aliases": ["bulk question upload", "upload multiple questions", "add multiple questions", "download bulk upload question template", "bulk upload question template", "bulk upload "],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_bulk_1",
+    "text": "1. Go to Question bank. 2. Click on bulk Upload. 3. Fill the required fields like Course Type and Master Course Name (Course Code auto-fills). 4. Download sample Excel template for bulk question upload for reference. 5. Upload completed Excel/CSV file for bulk question creation.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "bulk_upload",
+      "action": "Upload_multiple_questions_in_detail",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 12,
+      "aliases": ["download bulk upload question template", "bulk upload question template", "bulk upload","bulk question upload", "upload multiple questions", "add multiple questions"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_summary_0",
+    "text": "Question Bank → Question Bank Summary → Fill filters: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID.",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "question_summary",
+      "action": "fill_filters",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 13,
+      "aliases": ["summary filters", "question summary filters"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_summary_1",
+    "text": "1. Go to Question bank. 2. Click Question bank summary. 3. Fill filters: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID. 4. Click 'View Summary' to see summary or 'Download PDF' to export.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "question_summary",
+      "action": "view_or_download",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 14,
+      "aliases": ["view summary", "download summary pdf"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_course_type_qb",
+    "text": "Course Type: Classification of the course (e.g., B.Tech, M.Tech, Diploma) used to filter relevant master courses in Question Bank.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "course_type",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 15,
+      "aliases": ["course category", "type of course"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_master_course_name_qb",
+    "text": "Master Course Name: Official name of the course linked to Course Type. Used to identify which subject bank to use.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "master_course_name",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 16,
+      "aliases": ["main course name", "master subject name"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_status_qb",
+    "text": "Status: Current state of the question (Active/Inactive) indicating whether it can be used in assessments.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "status",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 17,
+      "aliases": ["question status", "active state"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_phase_term_qb",
+    "text": "Phase/Term: Academic phase or term in which the question is applicable, helping organize questions by study plan.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "phase_term",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 18,
+      "aliases": ["term", "academic phase"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_subject_qb",
+    "text": "Subject: The academic subject under which the question is categorized.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "subject",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 19,
+      "aliases": ["discipline", "subject name"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_topic_index_qb",
+    "text": "Topic Index ID: Unique identifier for a topic within a subject. Helps locate and manage questions in the Question Bank.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "topic_index",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 20,
+      "aliases": ["topic code", "topic identifier"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_option_qb",
+    "text": "Option: Primary choice category for a question, used to group similar questions.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "option",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 21,
+      "aliases": ["main option", "choice group"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_sub_option_qb",
+    "text": "Sub Option: Secondary or refined choice under the main Option for more specific classification.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "Sub_option",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 22,
+      "aliases": ["secondary option", "nested choice"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_category_qb",
+    "text": "Category: Broad classification of the question (e.g., Objective, Subjective).",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "Category",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 23,
+      "aliases": ["question type", "main category"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_sub_category_qb",
+    "text": "Sub Category: Detailed classification of a question under Category (e.g., MCQ, True/False).",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "Sub_category",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 24,
+      "aliases": ["sub type", "category detail"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_dv_qb",
+    "text": "DV (Difficulty Value): Numeric or labeled indicator showing the difficulty level of a question.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "DV",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 25,
+      "aliases": ["difficulty level", "difficulty score"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_id_qb",
+    "text": "ID: Unique identifier assigned to each question in the Question Bank.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "ID",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 26,
+      "aliases": ["question id", "unique identifier"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_question_qb",
+    "text": "Question: The actual text of the question stored in the Question Bank.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "Question",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 27,
+      "aliases": ["question text", "item text"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_answer_qb",
+    "text": "Answer: The correct response(s) for the question in the Question Bank.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "Answer",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:00:00Z",
+      "chunk_index": 28,
+      "aliases": ["solution", "correct response"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "bp_create_0",
+    "text": "Blueprint → Create Blueprint → Fill the mandatory Details → Click save. ",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "Navigation",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 29,
+      "aliases": ["create qp Blueprint", "create question paper Blueprint", "create exam paper Blueprint", "create Blueprint", "create question Blueprint", "generate Blueprint", "create Blueprint", "generate exam paper Blueprint", "generate qp set Blueprint"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "bp_create_1",
+    "text": "1. Go to Blueprint. 2. Click on Create Blueprint. 3. Fill mandatory details : Course Type, Master Course Name, Phase/Term. 4. Select subjects (use (>, >>, <, <<)). 5. Fill Title, Option (Subjective/Objective/Both), Marks of the Blueprint and click next. 6. Edit Blueprint table with ✎ Pencil. 7. After saving the changes there should be a Popup confirmation: 'Question Paper ID has been saved'. 8. Blueprint can be sent to OIC UEB right away.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "In_detail_navigation_Steps",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 30,
+      "aliases": ["create qp Blueprint", "create question paper Blueprint", "create exam paper Blueprint", "create Blueprint", "create question Blueprint", "generate Blueprint", "create Blueprint", "generate exam paper Blueprint", "generate qp set Blueprint"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "bp_view_0",
+    "text": "Blueprint → View Blueprint → Fill the mandatory Details → Click View.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "In_detail_navigation_Steps",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 31,
+      "aliases": ["view qp Blueprint", "view question paper Blueprint", "view exam paper Blueprint", "view Blueprint", "view question Blueprint", "see Blueprint", "List of Blueprint", "All exam paper Blueprint", "See all qp set Blueprint"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "bp_view_1",
+    "text": "1. Go to Blueprint. 2. Click on View Blueprint. 3. Fill details: Course Type, Master Course Name, Option, Phase/Term, Pending With (UEB, OIC-UEB, CO). 5. Click View Blueprint. 6. List of all the blueprints will be shown on the screen.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "In_detail_navigation_Steps",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 32,
+      "aliases": ["view qp Blueprint", "view question paper Blueprint", "view exam paper Blueprint", "view Blueprint", "view question Blueprint", "see Blueprint", "List of Blueprint", "All exam paper Blueprint", "See all qp set Blueprint"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "bp_view_2",
+    "text":"The table has approved, pending, rejected blueprints with actions: View, Copy, Edit, Delete on last column. Use these action button to View, Copy, Edit or Delete blueprints. ",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "Information",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 33,
+      "aliases": ["view qp Blueprint", "view question paper Blueprint", "view exam paper Blueprint", "view Blueprint", "view question Blueprint", "see Blueprint", "List of Blueprint", "All exam paper Blueprint", "See all qp set Blueprint"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "bp_rules_0",
+    "text":"Blueprint Rules :The UEB is responsible for creating blueprints. Once validated, the UEB sends the blueprint to the OIC-UEB for further approval. The OIC-UEB reviews and approves validated blueprints received from UEB. Before forwarding them, OIC-UEB also performs validation and then sends the approved blueprints to the CO for final approval. If the OIC-UEB or CO rejects a blueprint, it is deleted. The CO performs the final level of validation and gives final approval to blueprints approved by OIC-UEB",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "Information",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 34,
+      "aliases": ["view qp Blueprint", "view question paper Blueprint", "view exam paper Blueprint", "view Blueprint", "view question Blueprint", "see Blueprint", "List of Blueprint", "All exam paper Blueprint", "See all qp set Blueprint"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "def_course_type_bp",
+    "text": "Course Type: Defines the category of the course for which the blueprint is being created (e.g., B.Tech, M.Tech, Diploma). Selecting a course type helps filter the relevant master courses and subjects applicable for that blueprint.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 35,
+      "aliases": ["course category", "type of course"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_master_course_name_bp",
+    "text": "Master Course Name: The official name of the course under which the blueprint is created. It determines the academic structure, subjects, and evaluation scheme linked to that course type.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 36,
+      "aliases": ["main course name", "master subject name"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_phase_term_bp",
+    "text": "Phase/Term: Indicates the academic phase or semester (e.g., Phase I, Term II) for which the blueprint is applicable. It helps organize blueprints chronologically within the academic structure.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 37,
+      "aliases": ["term", "semester", "phase"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_subjects_bp",
+    "text": "Subjects: The list of subjects or papers included under the selected course and term. Each subject will have its own set of learning outcomes and marks distribution within the blueprint.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 38,
+      "aliases": ["subjects list", "course subjects"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_title_bp",
+    "text": "Title: A descriptive name given to the blueprint for easy identification. The title often includes the course name, phase, and subject to make it easily searchable.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 39,
+      "aliases": ["blueprint title", "bp name"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_option_bp",
+    "text": "Option: Specifies the question type structure of the blueprint — whether the paper is Subjective, Objective, or Both. This determines how the questions will be designed in the Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 40,
+      "aliases": ["exam option", "question type"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_marks_bp",
+    "text": "Marks: Defines the total marks allocated for the blueprint or for each subject within it. This information is used to balance question weightage while creating Question Paper Sets.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 41,
+      "aliases": ["total marks", "marks distribution"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "def_pending_with_bp",
+    "text": "Pending With: Indicates the current role responsible for the blueprint's review or approval stage — UEB, OIC-UEB, or CO. It reflects where the blueprint is in the workflow process.",
+    "type": "definition",
+    "metadata": {
+      "module": "Blueprint",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-10-13T21:30:00Z",
+      "chunk_index": 42,
+      "aliases": ["approval status", "current approver"],
+      "allowed_roles": ["UEB", "OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qp_create_0",
+    "text": "Question Paper Set → Create Question Paper Set → Fill the mandatory Details → Click save. ",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "Navigation",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 43,
+      "aliases": ["create qp set", "create question paper", "create exam paper", "create qp set details", "create question paper details", "generate qp set", "create question paper", "generate exam paper", "generate qp set details", "generate question paper details"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "qp_create_1",
+    "text": "1. Go to Question paper set. 2. Click on Create Question Paper Set. 3. Fill details: Course Type, Master Course Name, Course ID, Blueprint ID, QP Set (1 to 5 sets allowed), QP Title, Exam Type, DOE, Duration, Instructions. 4. Click Save. Popup confirmation: 'Question Paper ID has been saved'.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "In_detail_navigation_Steps",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 44,
+      "aliases": ["create qp set", "create question paper", "create exam paper", "create qp set details", "create question paper details", "generate qp set", "create question paper", "generate exam paper", "generate qp set details", "generate question paper details"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "qp_create_2",
+    "text": "After Popup confirmation: 'Question Paper ID has been saved'. Go to preview sets and check all questions in each sets. If do not want any Question, replace that question and save. ",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 45,
+      "aliases": ["create qp set", "create question paper", "create exam paper", "create qp set details", "create question paper details", "generate qp set", "create question paper", "generate exam paper", "generate qp set details", "generate question paper details"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "qp_view_0",
+    "text": "Question Paper Set → View Question Paper Set → Fill the mandatory Details → Click View. ",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "Navigation",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 46,
+      "aliases": ["view qp set", "view question paper", "view exam paper", "view qp set details", "view question paper details"],
+      "allowed_roles": ["UEB","OIC-UEB","CO"]
+    }
+  },
+  {
+    "id": "qp_view_1",
+    "text": "1. Go to Question paper set. 2. Click on view Question Paper Set. 3. Fill Filters: Course Type, Master Course Name, Course ID, Blueprint ID, Exam Type, DOE. 4. Click View Question Paper Set. 5. List of question paper sets will be displayed on the screen. 5. Click the Title and preview set to perform further actions like validation and submition.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "In_detail_navigation_Steps",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 47,
+      "aliases": ["create qp set", "create question paper", "create exam paper", "create qp set details", "create question paper details", "generate qp set", "create question paper", "generate exam paper", "generate qp set details", "generate question paper details"],
+      "allowed_roles": ["UEB","OIC-UEB","CO"]
+    }
+  },
+  {
+    "id": "qp_view_2",
+    "text": "After validating the set of question paper you can send this to OIC UEB for further approval. ",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "validation",
+      "action": "view",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 48,
+      "aliases": ["create qp set", "create question paper", "create exam paper", "create qp set details", "create question paper details", "generate qp set", "create question paper", "generate exam paper", "generate qp set details", "generate question paper details"],
+      "allowed_roles": ["UEB","OIC-UEB","CO"]
+    }
+  },
+  {
+    "id": "qp_validate_0",
+    "text": "Question paper Rules 1. UEB can create Question Paper sets. 2. UEB must validate the sets before sending for approval to OIC UEB. 3. OIC UEB can preview the sets to validate the sets and can recommend to CO for further approval or send back to UEB if modifications require. CO can approve the sets and publish it to moodle or can reject the sets. ",
+    "type": "Rules",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "validation",
+      "action": "Information",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 49,
+      "aliases": ["rules of qp set", "question paper set", "exam paper validation rules", "validation rules qp set details", "validation rules paper details"],
+      "allowed_roles": ["UEB","OIC-UEB","CO"]
+    }
+  },
+  {
+    "id": "qp_validate_1",
+    "text": "UEB can create the question paper sets. OIC UEB can approve, reject or send back the papersets",
+    "type": "Rules",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "validation",
+      "action": "Information",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 50,
+      "aliases": ["rules of qp set", "question paper set", "exam paper validation rules", "validation rules qp set details", "validation rules paper details"],
+      "allowed_roles": ["UEB","OIC-UEB","CO"]
+    }
+  },
+  {
+    "id": "def_course_type_qp",
+    "text": "Course Type: The classification of the course (e.g., B.Tech, M.Tech, Diploma). Selecting this helps filter relevant master courses when creating a Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 51,
+      "aliases": ["course category", "type of course"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_master_course_name_qp",
+    "text": "Master Course Name: The official name of the course linked to its Course Type. Used to identify which subject bank to use when creating a Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 52,
+      "aliases": ["main course name", "master subject name"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_course_id_qp",
+    "text": "Course ID: A unique identifier for a course generated when the course is created. It ensures that the Question Paper Set is tied to the correct course.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 53,
+      "aliases": ["course identifier", "course code"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_blueprint_id_qp",
+    "text": "Blueprint ID: A unique identifier linked to a Blueprint. It connects Question Paper Sets to the blueprint they were derived from. You can find Blueprint IDs in the 'View Blueprint' screen.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 54,
+      "aliases": ["bp id", "blueprint code"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_qp_set_qp",
+    "text": "QP Set: Short for Question Paper Set. It represents a collection of questions grouped under one paper instance.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 55,
+      "aliases": ["qp set", "question paper", "exam paper"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_exam_type_qp",
+    "text": "Exam Type: Specifies the kind of exam (e.g., Midterm, Endterm, Practical, Viva). This helps categorize and manage Question Paper Sets.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 56,
+      "aliases": ["type of exam", "exam category"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_doe_qp",
+    "text": "DOE: Stands for Date of Exam. It indicates when the Question Paper Set will be used for assessment.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 57,
+      "aliases": ["exam date", "date of exam"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_duration_qp",
+    "text": "Duration: The total time allotted for the exam in minutes or hours. Entered while creating the Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 58,
+      "aliases": ["exam duration", "total time"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_instructions_qp",
+    "text": "Instructions: The general guidelines shown to students at the start of the exam. Entered while creating the Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 59,
+      "aliases": ["guidelines", "exam instructions"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  }
+]

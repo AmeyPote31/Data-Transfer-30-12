@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Floating Chatbot</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        background: #f4f4f4;
+    }
+
+    /* Floating button */
+    .chatbot-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #3d4ca1;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: grab;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        user-select: none;
+    }
+
+    .chatbot-button img {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* Chatbox container */
+    .chatbox {
+        position: fixed;
+        bottom: 90px;
+        right: 20px;
+        width: 320px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        background: white;
+        display: none;
+        flex-direction: column;
+    }
+
+    .chat-header {
+        background-color: #3d4ca1;
+        color: white;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+    }
+
+    .chat-header img {
+        height: 35px;
+        margin-right: 10px;
+    }
+
+    .chat-title {
+        display: flex;
+        align-items: center;
+    }
+
+    .chat-close {
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .chat-body {
+        padding: 10px;
+        height: 300px;
+        overflow-y: auto;
+        background-color: #b2cbe3;
+    }
+
+    .chat-input {
+        padding: 10px;
+        background: #e6eef8;
+        display: flex;
+        align-items: flex-end;
+        border-bottom-left-radius: 12px;
+        border-bottom-right-radius: 12px;
+    }
+
+    /* Make input a textarea that grows */
+    .chat-input textarea {
+        flex: 1;
+        padding: 8px 10px;
+        border-radius: 12px;
+        border: 1px solid #ccc;
+        resize: none;
+        min-height: 35px;
+        max-height: 120px; /* limit growth */
+        overflow-y: auto;
+        line-height: 1.4em;
+    }
+
+    .chat-input button {
+        margin-left: 10px;
+        background: #3d4ca1;
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        cursor: pointer;
+    }
+
+    .message {
+        margin: 8px 0;
+        word-wrap: break-word;
+        white-space: pre-wrap;
+    }
+
+    .bot {
+        color: #000048;
+        font-weight: 380;
+    }
+
+    .user {
+        text-align: right;
+        color: #2d2d2d;
+    }
+
+    .label {
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<!-- Floating button -->
+<div class="chatbot-button" id="chatbot-toggle">
+    <img src="logo.jpg" alt="Bot">
+</div>
+
+<!-- Chatbox -->
+<div class="chatbox" id="chatbox">
+    <div class="chat-header">
+        <div class="chat-title">
+            <img src="logo.jpg" />
+            <div>
+                <div><strong>EMMS</strong> 
+                    <span style="background:#d3e0ff; border-radius:5px; padding:2px 6px; font-size:12px;">AI</span>
+                </div>
+                <div style="font-size: 14px;">E Assessment</div>
+            </div>
+        </div>
+        <div class="chat-close" id="chat-close">×</div>
+    </div>
+
+    <div class="chat-body" id="chat-area">
+        <div class="message bot"><span class="label">EMMS:</span> Hello! I'm EMMS, your <strong>AI Agent</strong>.<br>How can I assist you today?</div>
+    </div>
+
+    <div class="chat-input">
+        <textarea id="user-input" placeholder="Type your message..."></textarea>
+        <button onclick="sendMessage()">↑</button>
+    </div>
+</div>
+
+<script>
+    const chatToggle = document.getElementById("chatbot-toggle");
+    const chatBox = document.getElementById("chatbox");
+    const chatArea = document.getElementById("chat-area");
+    const userInput = document.getElementById("user-input");
+    const chatClose = document.getElementById("chat-close");
+
+    // Toggle chatbot
+    chatToggle.addEventListener("click", () => {
+        chatBox.style.display = (chatBox.style.display === "flex") ? "none" : "flex";
+    });
+
+    // Close with X button
+    chatClose.addEventListener("click", () => {
+        chatBox.style.display = "none";
+    });
+
+    // Auto-expand textarea
+    userInput.addEventListener("input", () => {
+        userInput.style.height = "auto"; 
+        userInput.style.height = Math.min(userInput.scrollHeight, 120) + "px";
+    });
+
+    // Send on Enter key (Shift+Enter for new line)
+    userInput.addEventListener("keypress", (e) => {
+        if (e.key === "Enter" && !e.shiftKey) {
+            e.preventDefault();
+            sendMessage();
+        }
+    });
+
+    // Helper: simulate streaming
+    async function streamText(element, text) {
+        const words = text.split(" ");
+        for (let i = 0; i < words.length; i++) {
+            element.innerHTML += (i === 0 ? "" : " ") + words[i];
+            chatArea.scrollTop = chatArea.scrollHeight;
+            await new Promise(r => setTimeout(r, 40)); // speed (ms) per word
+        }
+    }
+
+    // Send message function
+    async function sendMessage() {
+        const text = userInput.value.trim();
+        if (!text) return;
+
+        // Append user message
+        chatArea.innerHTML += `<div class='message user'><span class="label">You:</span> ${text}</div>`;
+        chatArea.scrollTop = chatArea.scrollHeight;
+        userInput.value = "";
+        userInput.style.height = "35px";
+
+        try {
+            const response = await fetch("http://127.0.0.1:5000/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ question: text })
+            });
+            const data = await response.json();
+
+            // Create empty bot message container
+            const botMsg = document.createElement("div");
+            botMsg.classList.add("message", "bot");
+            botMsg.innerHTML = `<span class="label">EMMS:</span> `;
+            chatArea.appendChild(botMsg);
+            chatArea.scrollTop = chatArea.scrollHeight;
+
+            // Stream response word by word
+            await streamText(botMsg, data.answer || data.error);
+
+        } catch (err) {
+            chatArea.innerHTML += `<div class='message bot'><span class="label">EMMS:</span> Error connecting to backend.</div>`;
+        }
+    }
+
+    // Draggable floating button (vertical only)
+    let isDragging = false;
+    let startY, startBottom;
+
+    chatToggle.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        startY = e.clientY;
+        startBottom = parseInt(window.getComputedStyle(chatToggle).bottom, 10);
+        chatToggle.style.cursor = "grabbing";
+    });
+
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        let newBottom = startBottom - (e.clientY - startY);
+        if (newBottom < 10) newBottom = 10;
+        if (newBottom > window.innerHeight - 80) newBottom = window.innerHeight - 80;
+        chatToggle.style.bottom = `${newBottom}px`;
+        chatBox.style.bottom = `${newBottom + 70}px`;
+    });
+
+    document.addEventListener("mouseup", () => {
+        isDragging = false;
+        chatToggle.style.cursor = "grab";
+    });
+</script>
+
+</body>
+</html>
